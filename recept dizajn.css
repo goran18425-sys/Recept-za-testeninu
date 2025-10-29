@@ -1,0 +1,28 @@
+body{
+    background-color: white;
+}
+
+h1{
+    color:rgb(244, 66, 66);
+}
+
+img{
+    width: 400px;
+}
+
+h2{
+    color:rgb(196, 102, 102);
+}
+
+ul{
+    color:#9a79b2;
+}
+
+ol{
+    color:#732aa8;
+}
+
+#dijeta{
+    color:rgb(255, 255, 255);
+    background-color: rgb(196, 102, 102);
+}
